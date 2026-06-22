@@ -1,0 +1,64 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+Thumbs.db
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files
+.env*
+!.env.example
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# macOS font metadata
+**/__MACOSX/**
+**/.DS_Store
+
+# local tooling / agent skills (not part of the site)
+.cursor/
+.agents/
+skills-lock.json
+
+# duplicate font source bundle (woff2 lives in public/fonts/)
+ClashDisplay_Complete/
+migha_display/
+
+# unused generated reference image
+Gemini_Generated_Image_*.png
+
+# local reference images
+WhatsApp*.jpeg
+WhatsApp*.jpg
+
+# local reference documents (confidential / not part of the site)
+*.pdf
